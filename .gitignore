@@ -1,0 +1,82 @@
+# -----------------------------
+
+# Python cache
+
+# -----------------------------
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# -----------------------------
+
+# Virtual environments
+
+# -----------------------------
+
+.venv/
+venv/
+env/
+ENV/
+
+# -----------------------------
+
+# uv files (keep lock if you want reproducible builds)
+
+# -----------------------------
+
+# Uncomment next line ONLY if you don't want to track dependency versions
+
+# uv.lock
+
+# -----------------------------
+
+# Database files (local data)
+
+# -----------------------------
+
+*.db
+*.sqlite3
+
+# -----------------------------
+
+# OS files
+
+# -----------------------------
+
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+
+# IDE files
+
+# -----------------------------
+
+.vscode/
+.idea/
+
+# -----------------------------
+
+# Logs
+
+# -----------------------------
+
+*.log
+
+# -----------------------------
+
+# Environment variables
+
+# -----------------------------
+
+.env
+
+# -----------------------------
+
+# Python version manager
+
+# -----------------------------
+
+.python-version
